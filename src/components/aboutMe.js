@@ -70,7 +70,7 @@ const AboutMe = () => {
         <div className="about-me-actions">
           <a
             className="about-me-button primary"
-            href="https://drive.google.com/file/d/1Tu3PhLKDnXApWcHO9FFtod1tvAt_nppd/view?usp=sharing"
+            href="https://drive.google.com/file/d/1ycpDHWOHSf8Y1wjYJW0NcqejqyYAof8I/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
           >

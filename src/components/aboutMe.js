@@ -19,12 +19,9 @@ const AboutMe = () => {
       <div className="about-me-container">
         <div className="about-me-main-card">
           <div className="about-me-intro">
-            <div className="role-badge">
-              <CodeIcon className="badge-icon" />
-              <span className="badge-txt">Software Engineer/Developer</span>
-            </div>
             <h3 className="about-me-subtitle">
-              MERN Stack & React Native Developer
+              <CodeIcon className="about-me-icon" /> &nbsp;
+              Software Developer & Mobile Application Developer 
             </h3>
             <p className="about-me-description">
               I'm a passionate full-stack developer specializing in building

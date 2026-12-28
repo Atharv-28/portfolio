@@ -72,25 +72,17 @@
   margin-bottom: 40px;
 }
 
-.role-badge {
-  display: inline-flex;
-  align-items: center;
-  color: var(--primary-color);
-  font-size: 1.5rem;
-  font-weight: 600;
-}
 
 .badge-icon {
-  font-size: 1.5rem !important;
+  font-size: 2rem !important;
   color: var(--primary-color);
   margin-top: 3px;
-  margin-right: 10px;
 }
 
 .about-me-subtitle {
   font-size: 2rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--primary-color);
   margin-bottom: 20px;
   line-height: 1.3;
 }

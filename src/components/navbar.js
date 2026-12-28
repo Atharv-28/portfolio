@@ -61,7 +61,7 @@ const Navbar = () => {
             </Link>
           </li>
           <li>
-            <Link to="/" onClick={() => handleNavigation("contact")}>
+            <Link to="/" onClick={() => handleNavigation("achievements")}>
               Achievements
             </Link>
           </li>

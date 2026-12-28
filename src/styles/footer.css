@@ -1,10 +1,43 @@
 .footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  height: 10vh;
+  min-height: 10vh;
   padding: 22px 16px;
   background-color: var(--primary-color);
   color: var(--text-white);
   text-align: center;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 8px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-icon {
+  width: 24px;
+  height: 40px;
+  color: var(--text-white);
+  transition: color 0.3s;
+}
+
+.social-links a:hover .social-icon {
+  color: var(--text-black);
+}
+
+.social-links a:focus-visible {
+  outline: 2px solid var(--text-white);
+  outline-offset: 4px;
 }
 
 .footer-text {

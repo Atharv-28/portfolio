@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="footer">
       <p className="footer-text">
-        © 2024-26 ATHARV MAYUR TAMBEKAR. All rights reserved.
+        © 2024-27 ATHARV MAYUR TAMBEKAR. All rights reserved.
       </p>
     </footer>
   );

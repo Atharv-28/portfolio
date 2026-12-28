@@ -148,7 +148,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--text-light);
+  background: var(--text-white);
   border-radius: 50%;
   box-shadow: 0 5px 15px var(--shadow-strong);
   transition: all 0.3s ease;

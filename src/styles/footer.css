@@ -1,5 +1,6 @@
 .footer {
   width: 100%;
+  height: 10vh;
   padding: 22px 16px;
   background-color: var(--primary-color);
   color: var(--text-white);

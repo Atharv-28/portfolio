@@ -16,12 +16,11 @@ const Contact = () => {
     >
       <div className="contact-container">
         <div className="contact-header">
-          <span className="contact-eyebrow">LET'S CONNECT</span>
           <h2 id="contact-title" className="contact-title">
             Contact Me
           </h2>
           <p className="contact-tagline">
-            Have a project in mind or just want to say hello? I’d love to hear
+            Have a opportunity or project in mind? I’d love to hear
             from you.
           </p>
         </div>

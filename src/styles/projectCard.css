@@ -52,6 +52,7 @@
     font-size: 1.2rem;
     font-weight: bold;
     margin: 0;
+    /* color: var(--primary-color); */
   }
 
   .project-links{
@@ -103,4 +104,5 @@
   display: flex;
   align-items: center;
   gap: 0.35rem;
+  color: var(--primary-color);
 }

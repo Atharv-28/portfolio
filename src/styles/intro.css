@@ -148,7 +148,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--text-white);
+  background: var(--primary-color);
   border-radius: 50%;
   box-shadow: 0 5px 15px var(--shadow-strong);
   transition: all 0.3s ease;
@@ -161,15 +161,15 @@
   background: var(--gradient-primary);
 }
 
+.social-link:hover .social-icon {
+  color: var(--text-white);
+}
 .social-icon {
   font-size: 1.5rem !important;
   color: var(--primary-color);
   transition: color 0.3s ease;
 }
 
-.social-link:hover .social-icon {
-  color: var(--text-white);
-}
 
 /* Image Container */
 .intro-image-container {

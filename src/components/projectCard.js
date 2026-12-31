@@ -1,38 +1,10 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { FaAndroid, FaGlobe, FaLaptopCode, FaMicrochip } from "react-icons/fa";
+import PlatformIcons from "./platformIcons";
 import "../styles/projectCard.css";
 
 const ProjectCard = ({ project }) => {
   const ico = project.icon;
-  
-  const getPlatformBadge = () => {
-    const platform = project.platform;
-
-    if (platform.includes('Website') && platform.includes('Android')) {
-      return (
-        <>
-          <FaGlobe aria-label="Website" title="Website" />
-          <FaAndroid aria-label="Android app" title="Android app" />
-        </>
-      );
-    } else if (platform.includes('Android') && platform.includes('IoT')) {
-      return (
-        <>
-          <FaAndroid aria-label="Android app" title="Android app" />
-          <FaMicrochip aria-label="Internet of Things" title="Internet of Things" />
-        </>
-      );
-    } else if (platform.includes('Android')) {
-      return <FaAndroid aria-label="Android app" title="Android app" />;
-    } else if (platform.includes('Website')) {
-      return <FaGlobe aria-label="Website" title="Website" />;
-    } else if (platform.includes('IoT')) {
-      return <FaMicrochip aria-label="Internet of Things" title="Internet of Things" />;
-    } else {
-      return <FaLaptopCode aria-label="Application" title="Application" />;
-    }
-  };
 
   return (
     <div className="project-card">
@@ -45,7 +17,7 @@ const ProjectCard = ({ project }) => {
           <div className="project-meta">
             <h3 className="project-name">{project.projectName}</h3>
             <div className="platform-badge">
-              {getPlatformBadge()}
+              <PlatformIcons platform={project.platform} />
             </div>
           </div>
         </div>

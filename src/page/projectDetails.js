@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useParams } from "react-router-dom";
 import ProjectList from "../utils/projectList";
+import PlatformIcons from "../components/platformIcons";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import "../styles/projectDetails.css";
@@ -39,7 +40,6 @@ const ProjectDetails = () => {
           src={project.icon}
           alt={`${project.projectName} Icon`}
         />
-        <h2>{project.projectName}</h2>
       </div>
       <div className="project-description">
         <p>{project.description}</p>
@@ -54,6 +54,7 @@ const ProjectDetails = () => {
                       {item.trim()}
                     </span>
                   ))
+                  
                 ) : (
                   <span className="tech-span">{value}</span>
                 )}
@@ -62,6 +63,10 @@ const ProjectDetails = () => {
           ) : (
             <p>No tech stack available.</p>
           )}
+        </div>
+        <div className="project-details-platform">
+          <p className="tech-stack">Platform: </p>
+          <PlatformIcons platform={project.platform} />
         </div>
 
         <h3>Snapshots</h3>

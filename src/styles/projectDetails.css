@@ -59,6 +59,16 @@
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
 }
 
+.project-details-platform {
+  display: flex;
+  gap: 1rem;
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin: 15px 0 25px;
+  /* border: 2px solid var(--primary-color); */
+  align-items: center;
+}
+
 .project-ico {
   height: 100px;
   width: 100px;

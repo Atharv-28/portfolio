@@ -1,6 +1,21 @@
 const ExperienceList = [
   {
     id: 1,
+    company: "Zerovaega Technologies Pvt. Ltd.",
+    logo: "/assets/companyLogos/zerovaega.png",
+    position: "Android Developer Intern",
+    duration: "Jan 2027 - June 2027",
+    period: "6 months",
+    description: [
+      "Designed and deployed cross-platform mobile features using React Native and Expo for Android and iOS within Agile development sprints, contributing to 3 production releases.",
+      "Integrated RESTful APIs with Express.js and MongoDB and containerized development workflows using Docker, reducing deployment inconsistencies by 40%.",
+      "Implemented Redux-based state management to centralize application state, reducing redundant API calls by 40% and improving overall application performance by 25%."
+    ],
+    certificateLink: "https://drive.google.com/file/d/1VfjpQUG_9HBK3_-2-_F9-8qQ5v38Ag0k/view?usp=sharing",
+    certificateText: "Letter of Experience",
+  },
+  {
+    id: 2,
     company: "Hisab OK",
     logo: "/assets/companyLogos/hisabok.jpg",
     position: "Software Engineer Intern",
@@ -15,7 +30,7 @@ const ExperienceList = [
     certificateText: "Letter of Experience",
   },
   {
-    id: 2,
+    id: 3,
     company: "UptoSkills",
     logo: "/assets/companyLogos/uptoskills.jpeg",
     position: "React JS Intern",
@@ -29,7 +44,7 @@ const ExperienceList = [
     certificateText: "Letter of Experience",
   },
   {
-    id: 3,
+    id: 4,
     company: "NULLCLASS",
     logo: "/assets/companyLogos/nullclass.png",
     position: "Web-developer Intern",
